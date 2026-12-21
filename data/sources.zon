@@ -6,20 +6,20 @@
     // These trees are only *parsed* by the indexer — they are never compiled
     // into the server, so upstream churn cannot break our build.
     .zig_std = .{
-        .url = "git+https://github.com/ziglang/zig.git?ref=master#738d2be9d6b6ef3ff3559130c05159ef53336224",
+        .url = "git+https://github.com/ziglang/zig.git?ref=master#18ce961fca33704095d3d09ddbc34703164812d0",
         .hash = "zig-0.0.0-Fp4XJNbCXw2v_D8DXrew2oo6vDN89kl-wEwpdX3pYuTq",
         .branch = "master",
-        .commit = "738d2be9d6b6ef3ff3559130c05159ef53336224",
+        .commit = "18ce961fca33704095d3d09ddbc34703164812d0",
         .scope = .{
             .include = .{"lib/std/**"},
             .exclude = .{"lib/std/**/testdata/**"},
         },
     },
     .mcp_zig = .{
-        .url = "git+https://github.com/muhammad-fiaz/mcp.zig.git?ref=main#1bc38f6a11ab79d2b2a01e07f63b52b24fc2d101",
-        .hash = "mcp-0.0.9-cIUFg028CgDKn08ehMGGt-Dz8ai5Ue11cy3BTiy79bIE",
+        .url = "git+https://github.com/muhammad-fiaz/mcp.zig.git?ref=main#9c6ad320e5b08656c0cc790caa3e43239f709d3c",
+        .hash = "mcp-0.0.9-cIUFg2y4CgA3aQVwben8l7GKVhQAYkdrSOwNDMs7FP5E",
         .branch = "main",
-        .commit = "1bc38f6a11ab79d2b2a01e07f63b52b24fc2d101",
+        .commit = "9c6ad320e5b08656c0cc790caa3e43239f709d3c",
         .scope = .{
             .include = .{"src/**"},
         },
